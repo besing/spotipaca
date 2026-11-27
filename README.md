@@ -17,6 +17,8 @@ You can't access this info in the official Spotify apps.
 Unfortunately I didn't have the time yet to host this as a public tool for everyone yet(!), so you need to build it yourself (easy).  
 Beforehand, you'll need a [**Spotify Account**](https://developer.spotify.com/dashboard/) (free account works as well) and sign up for a **Client ID** (personal API key).
 
+<img width="701" height="878" alt="Bildschirmfoto 2019-07-23 um 22 14 16" src="https://github.com/user-attachments/assets/46a3960b-38fb-4da6-8770-6e5f8f27d7a6" />
+
 ---
 
 ## Installation
@@ -47,40 +49,3 @@ yarn test
 Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app), and all the core environment, tools and workflows were untouched.
-
-![Screenshot of the app](https://besing.uber.space/image_hosting/spotipaca_screenshot.png)
-
----
-
-## TODO
-
-This is highly considered alpha software and I'll continuously improve things on it.  
-The goal is to have a hosted public version that every Spotify user can access without the need for dev tools or an API key.
-
-Of course I'm very happy about contributors to this project!
-
-My current upcoming plans / TODOs:
-
-### Code
-
-- [x] WIP: Add tests
-- [ ] Save app data in LocalStorage instead of just state? (quicker reload...?)
-- [ ] Clean up component structure a bit more (?)
-- [ ] Replace _Material UI_ by something simpler & with better performance (custom UI elements or other library)
-- [ ] Make sure (Webpack) tree shaking works as expected
-  - [ ] especially _Material UI_ module imports will need to be refactored
-- [ ] a11y
-- [ ] Replace TSlint (soon to be deprecated) by ESlint
-- [ ] Hide API client_id from bundle (currently included through env settings)
-- [ ] Register www.spotipaca.com domain
-
-### App features
-
-- [ ] Show (amount of) tracks of each album
-  - [ ] show emptied up space after deletion
-- [ ] Search Functionality (by Album Name...)
-
-### Design
-
-- [ ] App logo
-- [ ] Favicon
